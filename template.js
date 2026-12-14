@@ -9,7 +9,7 @@
 <div class="capa" id="inicio">
 <header>
 <img class="mascote" src="imagens/mascote.png" alt="Mapinguari com medalhão de rede neural e um holograma da América do Sul na mão">
-<h1><img src="imagens/logo.png" alt="MAPINGUARI — Ecossistema Nacional de Inteligência Artificial para o Nheengatu"></h1>
+<h1><img src="imagens/logo.png" alt="MAPINGUARI — Ecossistema Brasileiro de Inteligência Artificial para o Nheengatu"></h1>
 </header>
 <footer>
 <nav id="produtos" aria-label="Produtos do MAPINGUARI">

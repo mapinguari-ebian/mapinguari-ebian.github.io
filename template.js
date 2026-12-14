@@ -16,7 +16,7 @@
 
 <a href="mp-mt.html"><svg aria-hidden="true" viewBox="0 0 36 36"><path d="M3 8h19M12 4v4M18 8Q16 20 4 25M8 13q3 7 10 10M18 32l7-18 7 18M21 26h8"/></svg><b>MAPINGUARI-MT</b><span>Tradução</span></a>
 <a href="mp-corpus.html"><svg aria-hidden="true" viewBox="0 0 36 36"><path d="M5 8a13 5 0 1 0 26 0a13 5 0 1 0 -26 0v20a13 5 0 0 0 26 0V8M5 18a13 5 0 0 0 26 0"/></svg><b>MAPINGUARI</b><span>Corpus</span></a>
-<a href="mp-slm.html"><svg aria-hidden="true" viewBox="0 0 36 36"><path d="M7 7H29V29H7ZM12 12h12v12H12ZM12 3v4M12 29v4M3 12h4M29 12h4M18 3v4M18 29v4M3 18h4M29 18h4M24 3v4M24 29v4M3 24h4M29 24h4"/></svg><b>MAPINGUARI-SLM</b><span>Modelos Compactos</span></a>
+<a href="mp-slm.html"><svg aria-hidden="true" viewBox="0 0 36 36"><path d="M7 7H29V29H7ZM12 12h12v12H12ZM12 3v4M12 29v4M3 12h4M29 12h4M18 3v4M18 29v4M3 18h4M29 18h4M24 3v4M24 29v4M3 24h4M29 24h4"/></svg><b>MAPINGUARI-SLM</b><span>Modelos Compactos</span><span>de Linguagem</span></a>
 <a href="mp-llm.html"><svg aria-hidden="true" viewBox="0 0 36 36"><path d="M18 9C17 1 7 3 8 10Q1 12 5 19Q0 26 9 28C10 35 18 33 18 28V9C19 1 29 3 28 10Q35 12 31 19Q36 26 27 28C26 35 18 33 18 28M8 10q6 0 5 6M5 19q8-1 8 6M28 10q-6 0-5 6M31 19q-8-1-8 6"/></svg><b>MAPINGUARI-LLM</b><span>Modelos de Linguagem</span></a>
 <a href="mp-bench.html"><svg aria-hidden="true" viewBox="0 0 36 36"><path d="M4 31h28M7 26v-6h3v6zM16 26V16h3v10zM25 26V12h3v14zM4 15l9-8 6 4 11-9h-6M30 2v6"/></svg><b>MAPINGUARI-Bench</b><span>Avaliação</span></a>
 <a href="mp-lex.html"><svg aria-hidden="true" viewBox="0 0 36 36"><path d="M18 9Q12 5 3 6v23q9-1 15 3 6-4 15-3V6Q24 5 18 9v23M8 12l5 1M8 17l5 1M8 22l5 1M23 13l5-1M23 18l5-1M23 23l5-1"/></svg><b>MAPINGUARI-Lex</b><span>Recursos Lexicais</span></a>

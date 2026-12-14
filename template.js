@@ -42,7 +42,7 @@
     <!-- Para ativar o Blog, troque aria-disabled="true" por href="URL" e atualize o texto Em breve. -->
     <a class="atalho" aria-disabled="true">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H3v17h17v-9M8 16l1-4L19 2l3 3-10 10zM16 5l3 3"/></svg>
-      <div><strong>Blog</strong><small>Em breve</small></div>
+      <div><strong>Blog</strong>></div>
     </a>
     <a href="mp-publicacoes.html" class="atalho">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15M5 9l4 1M5 13l4 1M15 10l4-1M15 14l4-1"/></svg>

@@ -37,7 +37,7 @@
   <div class="atalhos">
     <a class="atalho" href="index.html">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></svg>
-      <div><strong>Página principal</strong><small>Voltar ao início</small></div>
+      <div><strong>Página principal</strong></div>
     </a>
     <!-- Para ativar o Blog, troque aria-disabled="true" por href="URL" e atualize o texto Em breve. -->
     <a class="atalho" aria-disabled="true">

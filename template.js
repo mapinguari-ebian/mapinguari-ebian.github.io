@@ -48,9 +48,9 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15M5 9l4 1M5 13l4 1M15 10l4-1M15 14l4-1"/></svg>
       <div><strong>Publicações</strong></div>
     </a>
-    <a class="atalho" href="#produtos">
+    <a class="atalho" href="#ferramentas">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
-      <div><strong>Produtos</strong><small>Ver os seis produtos</small></div>
+      <div><strong>Ferramentas</strong></div>
     </a>
   </div>
 </section>

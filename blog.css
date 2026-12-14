@@ -1,0 +1,120 @@
+#blog {
+  background: #f9faf5;
+  color: #163e2c;
+  padding: clamp(36px, 5vw, 76px) 5%;
+}
+#blog .revista {
+  max-width: 1100px;
+  margin: auto;
+}
+#blog h2 {
+  text-align: center;
+  margin: 0 0 12px;
+  font-size: clamp(34px, 4vw, 56px);
+}
+#blog .abertura {
+  text-align: center;
+  margin: 0 0 36px;
+  color: #456458;
+}
+#blog .destaque,
+#blog .leituras {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+#blog .destaque {
+  background: #083e2b;
+  color: white;
+  border-radius: 20px;
+  overflow: hidden;
+  grid-template-columns: 55% 45%;
+}
+#blog .paisagem {
+  background: url("imagens/floresta.webp") 32% center/cover;
+}
+#blog .leituras {
+  gap: 24px;
+  margin-top: 24px;
+  align-items: start;
+}
+#blog .texto {
+  padding: clamp(24px, 3vw, 42px);
+  min-width: 0;
+}
+#blog .leituras .texto {
+  background: white;
+  border: 1px solid #d6e5d9;
+  border-radius: 20px;
+}
+#blog small {
+  font:
+    bold 12px Arial,
+    sans-serif;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #226b48;
+}
+#blog .destaque small {
+  color: #bce49c;
+}
+#blog h3 {
+  font:
+    600 clamp(24px, 2.1vw, 31px)/1.15 Georgia,
+    serif;
+  margin: 16px 0;
+}
+#blog .destaque h3 {
+  font-size: clamp(27px, 2.65vw, 39px);
+}
+#blog p {
+  font:
+    17px/1.65 Arial,
+    sans-serif;
+  margin: 0 0 1em;
+}
+#blog summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  font-size: 15px;
+}
+#blog summary::-webkit-details-marker {
+  display: none;
+}
+#blog summary:after {
+  content: "+";
+  font-size: 22px;
+  line-height: 1;
+}
+#blog summary:hover b {
+  text-decoration: underline;
+}
+#blog details[open] summary:after {
+  content: "−";
+}
+#blog summary b:last-child,
+#blog details[open] b:first-child {
+  display: none;
+}
+#blog details[open] b:last-child {
+  display: block;
+}
+#blog details p:first-of-type {
+  margin-top: 12px;
+}
+@media (max-width: 800px) {
+  #blog .destaque,
+  #blog .leituras {
+    grid-template-columns: 1fr;
+  }
+  #blog .paisagem {
+    grid-row: 1;
+    height: 42vw;
+  }
+  #blog p {
+    font-size: 16px;
+  }
+}

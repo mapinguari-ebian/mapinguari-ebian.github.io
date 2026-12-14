@@ -1,4 +1,4 @@
-// Estrutura comum das oito páginas
+// Estrutura comum das páginas
 (() => {
   const main = document.querySelector("#conteudo");
 
@@ -39,8 +39,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></svg>
       <div><strong>Página principal</strong></div>
     </a>
-    <!-- Para ativar o Blog, troque aria-disabled="true" por href="URL" e atualize o texto Em breve. -->
-    <a class="atalho" aria-disabled="true">
+    <a class="atalho" href="mp-blog.html#blog">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H3v17h17v-9M8 16l1-4L19 2l3 3-10 10zM16 5l3 3"/></svg>
       <div><strong>Blog</strong></div>
     </a>

@@ -25,11 +25,10 @@ const equipe = [
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/2192198281698123",
   }, // 03
   {
-    nome: "Everton Baptista",
+    nome: "Everton da silva Baptista",
     foto: "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/7186165819277338",
     email: "everton@synapseai.com.br",
-    instituicao:
-      "Synapse AI",
+    instituicao: "Synapse AI",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/7186165819277338",
   }, // 04
 

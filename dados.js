@@ -24,6 +24,14 @@ const equipe = [
       "Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - Campus Manaus Zona Leste",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/2192198281698123",
   }, // 03
+  {
+    nome: "Everton Baptista",
+    foto: "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/2192198281698123",
+    email: "everton@synapseai.com.br",
+    instituicao:
+      "Synapse AI",
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/2192198281698123",
+  }, // 03
 
 ];
 

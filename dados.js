@@ -20,8 +20,7 @@ const equipe = [
     nome: "Elda Ely Gomes de Souza",
     foto: "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/2192198281698123",
     email: "elda.gomes@ifam.edu.br",
-    instituicao:
-      "Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - Campus Manaus Zona Leste",
+    instituicao:"Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - Campus Manaus Zona Leste",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/2192198281698123",
   }, // 03
   {

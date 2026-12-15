@@ -33,7 +33,7 @@ const equipe = [
   {
     nome: "Régis Antônio Saraiva Albuquerque",
     foto: "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/5133854135685623",
-    email: "everton@synapseai.com.br",
+    email: "regis.albuquerque1@gmail.com",
     instituicao: "A Empresa Brasileira de Pesquisa Agropecuária (Embrapa)",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623",
   }, // 05

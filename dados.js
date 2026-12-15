@@ -26,7 +26,7 @@ const equipe = [
   }, // 03
   {
     nome: "Everton Baptista",
-    foto: "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/2192198281698123",
+    foto: "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/7186165819277338",
     email: "everton@synapseai.com.br",
     instituicao:
       "Synapse AI",

@@ -1,17 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap');
 #pesquisadores {
   background: #f5f7ef;
   color: #103d29;
   padding: 54px 4% 72px;
   text-align: center;
 }
-/*h2 {
-  font:
-    600 clamp(32px, 3vw, 48px) Georgia,
-    serif;
-  margin: 0 0 36px;
-}*/
 h2 {
-    font: bold clamp(32px, 3vw, 48px) Arial, sans-serif;
+    /* font: 600 clamp(32px, 3vw, 48px) Georgia, serif; */
+    /* font: bold clamp(32px, 3vw, 48px) Arial, sans-serif; */
+
+    font: 900 clamp(32px, 3vw, 48px) 'Montserrat', sans-serif;
     margin: 0 0 36px;
 }
 #perfis {

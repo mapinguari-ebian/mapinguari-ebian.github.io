@@ -235,6 +235,14 @@ ul {
   line-height: 1.8;
   color: #103d29;
 }
+#projeto ul {
+    width: fit-content;
+    margin: 20px auto;
+    padding-left: 25px;
+    text-align: left;
+    line-height: 1.8;
+    font-size: clamp(16px, 1.3vw, 19px);
+}
 
 #projeto {
   background: #fff;

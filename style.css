@@ -298,10 +298,35 @@ ul {
   color: #526958;
   margin-top: 6px;
 }
-.atalhos a[href] {
-  background: #0b492e;
-  color: white;
-  cursor: pointer;
+/* Configuração geral das setas */
+.atalhos a[href]::after {
+    margin-left: auto;
+    font-size: 24px;
+}
+
+/* Página principal */
+.atalhos a[href="index.html"]::after {
+    content: "←";
+}
+
+/* Retornar ao início da página */
+.atalhos a[href="#inicio"]::after {
+    content: "↑";
+}
+
+/* Blog */
+.atalhos a[href="mp-blog.html#blog"]::after {
+    content: "→";
+}
+
+/* Publicações */
+.atalhos a[href="mp-publicacoes.html"]::after {
+    content: "↗";
+}
+
+/* Ferramentas */
+.atalhos a[href="mp-ferramentas.html"]::after {
+    content: "→";
 }
 .atalhos a[href] small {
   color: #dbecdb;

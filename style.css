@@ -290,6 +290,9 @@ ul {
   padding: 26px 20px;
   background: #f7faf5;
   font-size: 20px;
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              transform 0.3s ease;
 }
 .atalho svg {
   flex: none;
@@ -319,6 +322,7 @@ ul {
 }
 .atalhos a[href]:hover {
   background: #17613f;
+  color: #ffffff;
 }
 .atalhos a[href]:focus-visible {
   outline: 3px solid #b08021;

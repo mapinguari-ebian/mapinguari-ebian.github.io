@@ -3,7 +3,7 @@
 const equipe = [
   {
     nome: "Albert França Josuá Costa",
-    foto: "https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/foto-perfil/2975180103165963",
+    foto: "imagens/a.png",
     email: "albert.costa@ifam.edu.br",
     instituicao:
       "Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - Campus Manaus Zona Leste",

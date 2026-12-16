@@ -243,7 +243,7 @@ ul {
     text-align: left;
     line-height: 1.8;
     font-size: clamp(16px, 1.3vw, 19px);
-    list-style-position: outside;
+    list-style-position: inside;
 }
 
 #projeto {

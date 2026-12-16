@@ -237,6 +237,7 @@ ul {
 }
 #projeto ul {
     width: fit-content;
+    max-width: 74ch;
     margin: 20px auto;
     padding-left: 25px;
     text-align: left;

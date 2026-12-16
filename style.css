@@ -299,7 +299,7 @@ ul {
   margin-top: 6px;
 }
 .atalhos a[href]:after {
-    content: "↑";
+    content: "❯";
     margin-left: auto;
     font-size: 24px;
 }

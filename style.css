@@ -236,13 +236,14 @@ ul {
   color: #103d29;
 }
 #projeto ul {
-    width: fit-content;
+    width: 100%;
     max-width: 74ch;
     margin: 20px auto;
-    padding-left: 25px;
+    padding-left: 0;
     text-align: left;
     line-height: 1.8;
     font-size: clamp(16px, 1.3vw, 19px);
+    list-style-position: outside;
 }
 
 #projeto {

@@ -48,7 +48,11 @@
       <div><strong>Publicações</strong></div>
     </a>
     <a class="atalho" href="mp-ferramentas.html">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6
+        a1 1 0 0 0 1.4 0l3.77-3.77
+        a6 6 0 0 1-7.94 7.94l-7 7
+        a2.12 2.12 0 0 1-3-3l7-7
+        a6 6 0 0 1 7.94-7.94z"/></svg>
       <div><strong>Ferramentas</strong></div>
     </a>
   </div>

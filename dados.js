@@ -38,6 +38,14 @@ const equipe = [
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623",
   }, // 05
 
+    {
+    nome: "Régis Antônio Saraiva Albuquerque",
+    foto: "imagens/r.png",
+    email: "regis.albuquerque1@gmail.com",
+    instituicao: "A Empresa Brasileira de Pesquisa Agropecuária (Embrapa)",
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623",
+  }, // n
+
 ];
 
 // CONTATO DO PROJETO — preencha entre as aspas, incluindo o DDD.

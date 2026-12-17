@@ -39,11 +39,11 @@ const equipe = [
   }, // 05
 
     {
-    nome: "Régis Antônio Saraiva Albuquerque",
-    foto: "imagens/r.png",
-    email: "regis.albuquerque1@gmail.com",
-    instituicao: "A Empresa Brasileira de Pesquisa Agropecuária (Embrapa)",
-    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623",
+    nome: "Mapinguari",
+    foto: "imagens/mp-you.jpeg",
+    email: "mapinguari@ebian.com.br",
+    instituicao: "EBIAN",
+    lattes: "#",
   }, // n
 
 ];

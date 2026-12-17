@@ -38,13 +38,13 @@ const equipe = [
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623",
   }, // 05
 
-    {
-    nome: "Mapinguari",
-    foto: "imagens/mp-you.jpeg",
-    email: "mapinguari@ebian.com.br",
-    instituicao: "EBIAN",
-    lattes: "#",
-  }, // n
+  //{
+  //  nome: "Mapinguari",
+  //  foto: "imagens/mp-you.jpeg",
+  //  email: "mapinguari@ebian.com.br",
+  //  instituicao: "EBIAN",
+  //  lattes: "#",
+  //}, // 
 
 ];
 

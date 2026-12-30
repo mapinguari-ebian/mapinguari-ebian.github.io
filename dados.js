@@ -17,26 +17,19 @@ const equipe = [
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/0272908240515528",
   }, // 02
   {
-    nome: "Elda Ely Gomes de Souza",
-    foto: "imagens/e.png",
-    email: "elda.gomes@ifam.edu.br",
-    instituicao:"Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - Campus Manaus Zona Leste",
-    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/2192198281698123",
-  }, // 03
-  {
     nome: "Everton da Silva Baptista",
     foto: "imagens/eb.png",
     email: "everton@synapseai.com.br",
     instituicao: "Synapse AI",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/7186165819277338",
-  }, // 04
+  }, // 03
   {
     nome: "Régis Antônio Saraiva Albuquerque",
     foto: "imagens/r.png",
     email: "regis.albuquerque1@gmail.com",
     instituicao: "A Empresa Brasileira de Pesquisa Agropecuária (Embrapa)",
     lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623",
-  }, // 05
+  }, // 04
 
   //{
   //  nome: "Mapinguari",
